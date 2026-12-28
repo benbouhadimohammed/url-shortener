@@ -26,10 +26,7 @@ export const encodeBase62 = (id) => {
   return buildCode(id, '');
 };
 
-/**
- * Formats response object
- * Pure: (string, string, string) -> object
- */
+
 export const formatUrlResponse = (domain, shortCode, originalUrl) => ({
   shortCode,
   shortUrl: `${domain}/${shortCode}`,

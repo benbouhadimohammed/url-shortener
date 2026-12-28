@@ -11,7 +11,7 @@ export const createUrlRecord = async (originalUrl) => {
 
 export const updateShortCode = async (id, shortCode) => {
   const result = await db.query(
-    'UPDATE urls SET short_code = $1 WHERE id = $2 RETURNING *',
+    'UPDATE urls SET code = $1 WHERE id = $2 RETURNING *',
     [shortCode, id]
   );
   return result.rows[0];
@@ -19,7 +19,7 @@ export const updateShortCode = async (id, shortCode) => {
 
 export const findUrlByCode = async (shortCode) => {
   const result = await db.query(
-    'SELECT original_url FROM urls WHERE short_code = $1',
+    'SELECT original_url FROM urls WHERE code = $1',
     [shortCode]
   );
   return result.rows[0] || null;
