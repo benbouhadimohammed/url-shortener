@@ -1,5 +1,5 @@
 import redisClient from '../config/redis.js';
-import { findUrlByCode } from '../models/urlModel.js';
+import { findUrlByCode } from '../models/urlmodel.js';
 
 const CACHE_TTL_SECONDS = 86400; 
 
