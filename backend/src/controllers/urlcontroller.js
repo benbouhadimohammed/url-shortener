@@ -1,4 +1,4 @@
-import { createUrlRecord, updateShortCode, findUrlByCode } from '../models/urlModel.js';
+import { createUrlRecord, updateShortCode, findUrlByCode } from '../models/urlmodel.js';
 import {isValidUrl, encodeBase62} from '../utils/urlutils.js';
 import { getUrlByCodeCached } from '../services/urlservices.js';
 import redisClient from '../config/redis.js';
