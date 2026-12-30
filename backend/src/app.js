@@ -1,7 +1,7 @@
 import express from "express";
 import cors from "cors";
 import urlRoutes from './routes/urlroutes.js';
-import { redirectUrl } from './controllers/urlController.js'; // adapte selon ton fichier
+import { redirectUrl } from './controllers/urlcontroller.js'; 
 
 const app = express();
 
